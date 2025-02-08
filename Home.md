@@ -1,8 +1,9 @@
 ```mermaid
 ---
-title: Animal example
+title: DICOM Anonymizer
 ---
 classDiagram
+UI
     note "From Duck till Zebra"
     Animal <|-- Duck
     note for Duck "can fly\ncan swim\ncan dive\ncan help in debugging"
